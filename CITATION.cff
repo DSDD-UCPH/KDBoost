@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction"
+message: "If you use KDBoost in your research, please cite this software and the accompanying manuscript."
+type: software
+authors:
+  - family-names: Verhellen
+    given-names: Jonas
+    email: jonas.verhellen@sund.ku.dk
+    affiliation: "Department of Drug Design and Pharmacology, University of Copenhagen; Centre for Pharmaceutical Data Science Education, University of Copenhagen & University of Southern Denmark"
+  - family-names: De Deyn
+    given-names: Timothy
+    affiliation: "Department of Mathematics, Université libre de Bruxelles (ULB)"
+  - family-names: Vermillet
+    given-names: Arnault-Quentin
+    affiliation: "Department of Drug Design and Pharmacology, University of Copenhagen; Centre for Pharmaceutical Data Science Education, University of Copenhagen & University of Southern Denmark"
+  - family-names: Kooistra
+    given-names: Albert J.
+    affiliation: "Department of Drug Design and Pharmacology, University of Copenhagen; Centre for Pharmaceutical Data Science Education; Synamics Therapeutics; Kvantify"
+repository-code: "https://github.com/DSDD-UCPH/KDBoost"
+url: "https://arxiv.org/abs/2612.12893"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction"
+  authors:
+    - family-names: Verhellen
+      given-names: Jonas
+    - family-names: De Deyn
+      given-names: Timothy
+    - family-names: Vermillet
+      given-names: Arnault-Quentin
+    - family-names: Kooistra
+      given-names: Albert J.
+  year: 2026
+  url: "https://arxiv.org/abs/2612.12893"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.12893"
+keywords:
+  - gradient-boosting
+  - gaussian-processes
+  - uncertainty-quantification
+  - active-learning
+  - cheminformatics
+  - scientific-machine-learning
+  - probabilistic-machine-learning

@@ -1,0 +1,21 @@
+{
+  "query": {
+    "sample_id": "CycPeptMPDB_2864",
+    "observed": -5.22,
+    "predicted": -5.330410521967244,
+    "predictive_sd": 0.3715783485238669,
+    "covariate_mean": -5.725395288780848,
+    "relational_correction": 0.3949847668136037
+  },
+  "fold": 0,
+  "reference_term_absolute_sum": 1680.6653437436726,
+  "map_coordinates": [
+    "MolWt",
+    "TPSA"
+  ],
+  "selected_reference_rows": [
+    118,
+    137,
+    138
+  ]
+}

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.venv/
+*.egg-info/
+build/
+dist/
+paper/output/
+paper/assets/
+data/
+raw/
+models/
+embeddings/
+*.pkl
+*.pickle
+*.joblib
+.env
+.env.*
+
+# Local research checkout; excluded from the public repository.
+/development/

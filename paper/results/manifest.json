@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "scope": "Only numerical values used by the saved paper figures or their four-way supplement",
+  "licenses": "Code license does not grant upstream data/artwork rights; see THIRD_PARTY.md and docs/DATA_POLICY.md",
+  "files": [
+    {
+      "path": "gdp/region_catalog.csv",
+      "sha256": "38dd9004fd01c2a0cd5ca197f1798173c5eae425c72e6162afe92d83459d02f6",
+      "bytes": 1214,
+      "source": "paper_gdp_figure/gdp_plot_metrics_with_tabiclv2.csv; synthetic_threeway_showcase_v6/gdp_nuts2_*",
+      "figure": "GDP performance and maps",
+      "kind": "Model metrics and geographic join identifiers",
+      "policy": "No GDP observations/covariates or GIS polygons. TabICL split counts differ; see paper README.",
+      "rows": 242,
+      "columns": [
+        "FID"
+      ]
+    },
+    {
+      "path": "gdp/region_metrics.csv",
+      "sha256": "c5a32e1094b6e1a802abe68ccaddf67172ae95844516c8c3feff5807a2748a2c",
+      "bytes": 9147,
+      "source": "paper_gdp_figure/gdp_plot_metrics_with_tabiclv2.csv; synthetic_threeway_showcase_v6/gdp_nuts2_*",
+      "figure": "GDP performance and maps",
+      "kind": "Model metrics and geographic join identifiers",
+      "policy": "No GDP observations/covariates or GIS polygons. TabICL split counts differ; see paper README.",
+      "rows": 146,
+      "columns": [
+        "FID",
+        "nlpd",
+        "crps",
+        "rmse"
+      ]
+    },
+    {
+      "path": "gdp/split_metrics.csv",
+      "sha256": "374d848f527538e47d5400344b17e4ee3e78ff8c8684e34429262352b33e04a4",
+      "bytes": 13343,
+      "source": "paper_gdp_figure/gdp_plot_metrics_with_tabiclv2.csv; synthetic_threeway_showcase_v6/gdp_nuts2_*",
+      "figure": "GDP performance and maps",
+      "kind": "Model metrics and geographic join identifiers",
+      "policy": "No GDP observations/covariates or GIS polygons. TabICL split counts differ; see paper README.",
+      "rows": 153,
+      "columns": [
+        "split_type",
+        "split",
+        "model",
+        "rmse",
+        "mae",
+        "nlpd",
+        "crps"
+      ]
+    },
+    {
+      "path": "gw/attribution.json",
+      "sha256": "87977e39e43a658515a6b4aa954a0aafa7478aca20ce779e94a2372008f8af8c",
+      "bytes": 292,
+      "source": "paper_gw_row/attribution.json, reference_contributions.csv, split_metrics.csv, waveform_sensitivity.json; selected normalized traces",
+      "figure": "GW/neural panels c-e",
+      "kind": "Fitted scores/contributions and display-derived waveform curves",
+      "policy": "No full SXS archive. Upstream extract permissions/citations require review."
+    },
+    {
+      "path": "gw/plot_curves.json",
+      "sha256": "376010ef64f3614ec99aa12ee2d93b316370c92c37e6057cd63e25c07de722cc",
+      "bytes": 54937,
+      "source": "paper_gw_row/attribution.json, reference_contributions.csv, split_metrics.csv, waveform_sensitivity.json; selected normalized traces",
+      "figure": "GW/neural panels c-e",
+      "kind": "Fitted scores/contributions and display-derived waveform curves",
+      "policy": "No full SXS archive. Upstream extract permissions/citations require review."
+    },
+    {
+      "path": "gw/reference_contributions.csv",
+      "sha256": "82ee89c489e8afdb1e7cc807d4b6f449756ca032b0566f5a7993f85d372d0180",
+      "bytes": 7201,
+      "source": "paper_gw_row/attribution.json, reference_contributions.csv, split_metrics.csv, waveform_sensitivity.json; selected normalized traces",
+      "figure": "GW/neural panels c-e",
+      "kind": "Fitted scores/contributions and display-derived waveform curves",
+      "policy": "No full SXS archive. Upstream extract permissions/citations require review.",
+      "rows": 102,
+      "columns": [
+        "simulation_id",
+        "mass_ratio",
+        "effective_spin",
+        "contribution"
+      ]
+    },
+    {
+      "path": "gw/split_metrics.csv",
+      "sha256": "857c92edca6b9196ff115035a721cfc5b84c42fadab54272af4598cbbf8a5109",
+      "bytes": 996,
+      "source": "paper_gw_row/attribution.json, reference_contributions.csv, split_metrics.csv, waveform_sensitivity.json; selected normalized traces",
+      "figure": "GW/neural panels c-e",
+      "kind": "Fitted scores/contributions and display-derived waveform curves",
+      "policy": "No full SXS archive. Upstream extract permissions/citations require review.",
+      "rows": 12,
+      "columns": [
+        "seed",
+        "method",
+        "rmse",
+        "mae",
+        "nlpd",
+        "crps"
+      ]
+    },
+    {
+      "path": "gw/waveform_sensitivity.json",
+      "sha256": "c1542ecc2b2cedeb9e742041fee1b2983e3a909151dc4529a621fb9566073c00",
+      "bytes": 2738,
+      "source": "paper_gw_row/attribution.json, reference_contributions.csv, split_metrics.csv, waveform_sensitivity.json; selected normalized traces",
+      "figure": "GW/neural panels c-e",
+      "kind": "Fitted scores/contributions and display-derived waveform curves",
+      "policy": "No full SXS archive. Upstream extract permissions/citations require review."
+    },
+    {
+      "path": "macrocycle/figure_metadata.json",
+      "sha256": "0fc84fd3333c335631ada9c60390762223fbe996f263b8d507cd2131cddafa6b",
+      "bytes": 429,
+      "source": "macrocycle_regression/fold_metrics.csv; GP_morgan_ecfp4 rows from macrocycle_gp_representation_ablation/fold_metrics.csv; paper_macrocycle_figure/*",
+      "figure": "Macrocycle panels a-d",
+      "kind": "Fitted scores, weights, contributions and display coordinates",
+      "policy": "No source tables, quantum features, SMILES, sequences, structures, fingerprints or embeddings. RF/XGBoost CRPS and NLPD are excluded; only their RMSE and MAE remain."
+    },
+    {
+      "path": "macrocycle/map_coordinates.csv",
+      "sha256": "6f4ad5c77a1f9ddf862a52a7ff43b4b1ab98a91d3374e04666f44b4c7dc33895",
+      "bytes": 7653,
+      "source": "macrocycle_regression/fold_metrics.csv; GP_morgan_ecfp4 rows from macrocycle_gp_representation_ablation/fold_metrics.csv; paper_macrocycle_figure/*",
+      "figure": "Macrocycle panels a-d",
+      "kind": "Fitted scores, weights, contributions and display coordinates",
+      "policy": "No source tables, quantum features, SMILES, sequences, structures, fingerprints or embeddings. RF/XGBoost CRPS and NLPD are excluded; only their RMSE and MAE remain.",
+      "rows": 513,
+      "columns": [
+        "MolWt",
+        "TPSA"
+      ]
+    },
+    {
+      "path": "macrocycle/reference_molecules.csv",
+      "sha256": "12556525083c368f91560f0efb0979769a8ed83243950aee355ee61eb61f571e",
+      "bytes": 219,
+      "source": "macrocycle_regression/fold_metrics.csv; GP_morgan_ecfp4 rows from macrocycle_gp_representation_ablation/fold_metrics.csv; paper_macrocycle_figure/*",
+      "figure": "Macrocycle panels a-d",
+      "kind": "Fitted scores, weights, contributions and display coordinates",
+      "policy": "No source tables, quantum features, SMILES, sequences, structures, fingerprints or embeddings. RF/XGBoost CRPS and NLPD are excluded; only their RMSE and MAE remain.",
+      "rows": 3,
+      "columns": [
+        "label",
+        "sample_id",
+        "contribution",
+        "fitted_cross_covariance"
+      ]
+    },
+    {
+      "path": "macrocycle/representation_corrections.csv",
+      "sha256": "3511649493456d1069ae0689ee18536c287259370a4e331499294df6c7c9007f",
+      "bytes": 207,
+      "source": "macrocycle_regression/fold_metrics.csv; GP_morgan_ecfp4 rows from macrocycle_gp_representation_ablation/fold_metrics.csv; paper_macrocycle_figure/*",
+      "figure": "Macrocycle panels a-d",
+      "kind": "Fitted scores, weights, contributions and display coordinates",
+      "policy": "No source tables, quantum features, SMILES, sequences, structures, fingerprints or embeddings. RF/XGBoost CRPS and NLPD are excluded; only their RMSE and MAE remain.",
+      "rows": 6,
+      "columns": [
+        "representation",
+        "correction"
+      ]
+    },
+    {
+      "path": "macrocycle/representation_weights.csv",
+      "sha256": "250f298da65afd2994fca9d9cd7e74e49f97ac3c45ed4c8d6a58c130a5a89b5a",
+      "bytes": 649,
+      "source": "macrocycle_regression/fold_metrics.csv; GP_morgan_ecfp4 rows from macrocycle_gp_representation_ablation/fold_metrics.csv; paper_macrocycle_figure/*",
+      "figure": "Macrocycle panels a-d",
+      "kind": "Fitted scores, weights, contributions and display coordinates",
+      "policy": "No source tables, quantum features, SMILES, sequences, structures, fingerprints or embeddings. RF/XGBoost CRPS and NLPD are excluded; only their RMSE and MAE remain.",
+      "rows": 5,
+      "columns": [
+        "morgan_ecfp4",
+        "maccs",
+        "atom_pair",
+        "topological_torsion",
+        "rdkit_path",
+        "chemberta"
+      ]
+    },
+    {
+      "path": "macrocycle/split_metrics.csv",
+      "sha256": "19d332c6ed4240c51719f9fcb0ec769fd47c9ee9f4a7031523812cea97f1b16e",
+      "bytes": 1991,
+      "source": "macrocycle_regression/fold_metrics.csv; GP_morgan_ecfp4 rows from macrocycle_gp_representation_ablation/fold_metrics.csv; paper_macrocycle_figure/*",
+      "figure": "Macrocycle panels a-d",
+      "kind": "Fitted scores, weights, contributions and display coordinates",
+      "policy": "No source tables, quantum features, SMILES, sequences, structures, fingerprints or embeddings. RF/XGBoost CRPS and NLPD are excluded; only their RMSE and MAE remain.",
+      "rows": 25,
+      "columns": [
+        "fold",
+        "model",
+        "source",
+        "rmse",
+        "mae",
+        "crps",
+        "marginal_nll"
+      ]
+    },
+    {
+      "path": "neural/attribution.json",
+      "sha256": "2d67eadd68dbce5d3658bfd31db331fc45a30317d05f607928a71105f9f90be4",
+      "bytes": 17321,
+      "source": "paper_spikebench_row/split_metrics.csv; final raster_example only",
+      "figure": "GW/neural panels f-g and four-way supplement",
+      "kind": "Fitted scores/contributions and four normalized mini traces",
+      "policy": "No raw timestamps or recording archive. Upstream extract permissions/citations require review."
+    },
+    {
+      "path": "neural/split_metrics.csv",
+      "sha256": "c41f5cf66f357cbfe674de50236a61c1c8dc2245f7b5f1902276d129d7c60cfc",
+      "bytes": 3900,
+      "source": "paper_spikebench_row/split_metrics.csv; final raster_example only",
+      "figure": "GW/neural panels f-g and four-way supplement",
+      "kind": "Fitted scores/contributions and four normalized mini traces",
+      "policy": "No raw timestamps or recording archive. Upstream extract permissions/citations require review.",
+      "rows": 40,
+      "columns": [
+        "task",
+        "split",
+        "model",
+        "auroc",
+        "accuracy",
+        "log_loss",
+        "brier"
+      ]
+    },
+    {
+      "path": "synthetic/showcase_path_predictions.csv",
+      "sha256": "1e050202fd194c154d233d687466e32554e6ffa23a8168ce739c342b26fd4a5f",
+      "bytes": 59030,
+      "source": "synthetic_threeway_showcase_v6/showcase_path_predictions.csv",
+      "figure": "Synthetic single-row figure",
+      "kind": "Authored simulation outputs",
+      "policy": "Only displayed truth, observations, predictions and display-limit values.",
+      "rows": 220,
+      "columns": [
+        "x",
+        "y",
+        "oracle_mean",
+        "oracle_lower90",
+        "oracle_upper90",
+        "trees_mean",
+        "trees_lower90",
+        "trees_upper90",
+        "gp_mean",
+        "gp_lower90",
+        "gp_upper90",
+        "kdboost_mean",
+        "kdboost_lower90",
+        "kdboost_upper90"
+      ]
+    }
+  ]
+}

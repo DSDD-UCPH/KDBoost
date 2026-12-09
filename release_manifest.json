@@ -1,0 +1,566 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "ced447a891638bf2cc804146c15fd5b0d6f511be94c9d2369e4be0e6d8abf09e",
+      "bytes": 45
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "sha256": "84c4817fccec6ec142874da2941be479749557caab81fd7dc8069b696736cf0a",
+      "bytes": 833
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "sha256": "b88a817da492f01ea5fcf01175e717976e8d04d27364c50c7fe2b62b8c8e7947",
+      "bytes": 617
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "b9c54cf7c4d3677bff8b37d642820be83e7801287fbd3255c6ef3997fb21dd29",
+      "bytes": 286
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "cab6bb88d63adba9dbd4928c57efc8359ab132b88d999913e3bccea39adbd524",
+      "bytes": 1966
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "MANIFEST.in",
+      "sha256": "3d8e7fff5866dff681beb629674277bd6e8434d79fd3fbafc21a22af65242be2",
+      "bytes": 434
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "73698808e2ebd784fba2445fe58da0f2c5f67a491af940c13669c509cfe5c73c",
+      "bytes": 212
+    },
+    {
+      "path": "README.md",
+      "sha256": "c78dd4c1f5e4e40e70a6cee6f3198b7acc7cfb0aaa5becfe9e6bc64c54713ea2",
+      "bytes": 9333
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "sha256": "e899b86bf67abad15a111bfa5647672b49019f66221755c478d2c2f5a2d95177",
+      "bytes": 2963
+    },
+    {
+      "path": "bindings/julia/KDBoost.jl",
+      "sha256": "6453667e0a641b10abc8418e7c7bc9054fac8c745ecbec14656f6a26fc998c3c",
+      "bytes": 6190
+    },
+    {
+      "path": "bindings/julia/README.md",
+      "sha256": "6e79962308bbede7cb1dba19f3fb3c1d26362be60a3aaea2c2b08ab5dd31a08f",
+      "bytes": 1264
+    },
+    {
+      "path": "bindings/r/README.md",
+      "sha256": "c76ef5895796a2de38f90ed7065f002a10bdc527b8eaa76c6a157099a2286112",
+      "bytes": 1447
+    },
+    {
+      "path": "bindings/r/kdboost.R",
+      "sha256": "a92fd0d7e68cd82e49c204ca7a81ec269e031334a2f82dc2cb071d377d1a72fd",
+      "bytes": 5198
+    },
+    {
+      "path": "docs/API.md",
+      "sha256": "ad71093173136d7b8045e0e604d3106f5935dcd6df0b649482b84d8103362883",
+      "bytes": 4485
+    },
+    {
+      "path": "docs/DATA_POLICY.md",
+      "sha256": "558b2629a116601e96af5103ef86857eb7fdc02820ec9e0e80c438d6fb3387ad",
+      "bytes": 2205
+    },
+    {
+      "path": "docs/RELEASE_CHECKLIST.md",
+      "sha256": "23cbfec620f090aea0b10353c1f35691f90c1aafcd18b33bdc3ab588dd249d8e",
+      "bytes": 810
+    },
+    {
+      "path": "docs/figures/fig1_overview.png",
+      "sha256": "b13952ef377b1d50fc7d519da06fb1152e5bbedf62b7dbd1291bcb446d6642d8",
+      "bytes": 450070
+    },
+    {
+      "path": "docs/figures/fig2_synthetic.png",
+      "sha256": "62069c0ed27d61e2c97d6b0344c9cbd013100f15bf440de58622cb1d79607ca8",
+      "bytes": 315843
+    },
+    {
+      "path": "docs/figures/fig3_gdp.png",
+      "sha256": "b79e571dfa54d84031265711c598d3ad6887ce4c068ee16a634d023da368e1fc",
+      "bytes": 867088
+    },
+    {
+      "path": "docs/figures/fig4_macrocycles.png",
+      "sha256": "1b6aabd7322468359018c29daab1150da9aafcec11b844b79adc480bbc775981",
+      "bytes": 893273
+    },
+    {
+      "path": "docs/figures/fig5_gw_neural.png",
+      "sha256": "b00a17250f2cc09817492ee12e5895c799cfe02563bdf5ecac94c907a41b904a",
+      "bytes": 1181913
+    },
+    {
+      "path": "examples/active_learning_bo.py",
+      "sha256": "96d0bb3183e57aa645d7f22d464dea11496f193486e2b27d406772796570a66e",
+      "bytes": 3290
+    },
+    {
+      "path": "examples/classification.py",
+      "sha256": "d1cbb60f8b2fc74c354b1cb777b727f2bd033bdda331853ee185c55bbc3bbbd8",
+      "bytes": 520
+    },
+    {
+      "path": "examples/molecular_smiles.py",
+      "sha256": "57cfdf7040b2e6008be4e5d1c230240b4805ad683ed8d82bb3e4fbb2d546ee15",
+      "bytes": 3518
+    },
+    {
+      "path": "examples/multiple_representations.py",
+      "sha256": "973b4f978f108da5c7ed55683d060220a6bbf1168456d1d78ef1f74dda6d1fee",
+      "bytes": 893
+    },
+    {
+      "path": "examples/regression.py",
+      "sha256": "3a7453febba9a4d2d6f4589b64cbd280e76a877bd132daa4344e8f8ec1ac7db4",
+      "bytes": 932
+    },
+    {
+      "path": "examples/spatial_regression.py",
+      "sha256": "2a3182bdba0dcb23f64bb73ea513c0cf85a7663012e538e29f5d93d1138042ba",
+      "bytes": 2732
+    },
+    {
+      "path": "kdboost/__init__.py",
+      "sha256": "3716e106553d4cbc4ea31f8c4d8ad128d97ee40de6e8d30a81390283ac478f07",
+      "bytes": 5292
+    },
+    {
+      "path": "kdboost/binary_classification.py",
+      "sha256": "f9007e9458663a6dc23a0b2c6b0ca5bce5d02d6cb2070ebb3afaf00ec8f73bd1",
+      "bytes": 2182
+    },
+    {
+      "path": "kdboost/calibration_diagnostics.py",
+      "sha256": "613c38090cc41a2ace59c4d7b320a3db84e934456ae13710afcd97b0aac5fc5d",
+      "bytes": 14533
+    },
+    {
+      "path": "kdboost/calibration_plots.py",
+      "sha256": "9e642966f663df563157e97570e6249f3c9770db3520d811e8ba13e2a0f75acc",
+      "bytes": 3228
+    },
+    {
+      "path": "kdboost/correlated_fisher_spatial.py",
+      "sha256": "53821ad7735f9d7da3838913a04b95579465439ac1c3f558818481ac82d51796",
+      "bytes": 103648
+    },
+    {
+      "path": "kdboost/estimators.py",
+      "sha256": "12d8d8ca953195f1bf9cccc4e96089cb4cd2016c9fb3e5563bff5ad56f80953d",
+      "bytes": 14594
+    },
+    {
+      "path": "kdboost/frozen_output_correlation.py",
+      "sha256": "c7ca23f47361c347ab39ea6575d51342bb7c5bade2118e49721a8d8c1c52a625",
+      "bytes": 5875
+    },
+    {
+      "path": "kdboost/kernel_diagnostics.py",
+      "sha256": "cc760ef3f765742d55f5960d3b5fb35baf8423eb92d0506f1a9e8d854bcda4db",
+      "bytes": 10057
+    },
+    {
+      "path": "kdboost/kernels.py",
+      "sha256": "1d0340cb3caa449cd2bb848a79046e76236f3a6fdd64bff02322bd1c91d9f702",
+      "bytes": 36311
+    },
+    {
+      "path": "kdboost/latent_inference.py",
+      "sha256": "822c248ba5d3071f36a5bacefa9852b499486c373b0e462ba83a325a577c5388",
+      "bytes": 10512
+    },
+    {
+      "path": "kdboost/low_rank_gaussian.py",
+      "sha256": "faff234047d68d0d7090dc4c272d8046d8bfe3af5999e5980949dfe6dd2bac51",
+      "bytes": 9403
+    },
+    {
+      "path": "kdboost/multiclass_alternatives.py",
+      "sha256": "6e16ebe2ab69ef177f08acf09961c56da67380842788217cb9a59cbe3f8891d6",
+      "bytes": 4656
+    },
+    {
+      "path": "kdboost/multiclass_classification.py",
+      "sha256": "166a35c030e53d51ee2dda74851ea97b611cb4ee3c695662879fc7b619838d5c",
+      "bytes": 2571
+    },
+    {
+      "path": "kdboost/multioutput_gaussian.py",
+      "sha256": "f08feb5c7ce51a230aba46990ae6e6f343ec40dd4cd1fe67ad80e4af56a6cc2c",
+      "bytes": 19922
+    },
+    {
+      "path": "kdboost/multioutput_optimization.py",
+      "sha256": "fc52a1889998259724bfcf0d667b5bb16389246e5823d61c84c3ae26fc7ca0a2",
+      "bytes": 4040
+    },
+    {
+      "path": "kdboost/multivariate_gaussian.py",
+      "sha256": "5f4513813a81ebf72c337418672146a09b5746fcbb5570a58074d63b46706cb9",
+      "bytes": 22057
+    },
+    {
+      "path": "kdboost/native_softmax.py",
+      "sha256": "de968e4db6f506635134d87e7a55fe81664ff5c9acf8823aaca5c3b532f7ea97",
+      "bytes": 16243
+    },
+    {
+      "path": "kdboost/probabilistic_leaves.py",
+      "sha256": "372ab8fbafe33d94769aa5ef4b9d8d1c192078b2b22659dacd421add2b4e92a3",
+      "bytes": 12329
+    },
+    {
+      "path": "kdboost/regularized_multioutput.py",
+      "sha256": "df9612ab674c36faf01e77695c9205be265fa3a8217625a72c8bb4edb48bf242",
+      "bytes": 14414
+    },
+    {
+      "path": "kdboost/representation_testing.py",
+      "sha256": "6a1d3758ed4322f0ecdc10d2d2fc821afc2e97f429501e5e363660d3807e1e0d",
+      "bytes": 5617
+    },
+    {
+      "path": "kdboost/response_families.py",
+      "sha256": "f419deea57a6763febb95b60cbd8c03a1e6b2c52a97846f310339b79bd7292ce",
+      "bytes": 10093
+    },
+    {
+      "path": "kdboost/shrunk_correlation_gaussian.py",
+      "sha256": "79233d0482a02f8072e86ef3cfe55e9403bc01742b6f2919cc706597c732be91",
+      "bytes": 6518
+    },
+    {
+      "path": "kdboost/spike_structure_kernels.py",
+      "sha256": "4df489b0804e581337f948aa8542e3e586f791563b8cb54b6530e4ca223dbe2a",
+      "bytes": 3404
+    },
+    {
+      "path": "kdboost/student_t_mean_boosting.py",
+      "sha256": "fe6f8ae305ae0372f271e5bfada89e73ba5cb46d6786ebd6dbecb55d66018944",
+      "bytes": 28346
+    },
+    {
+      "path": "kdboost/trajectory_waveform_kernels.py",
+      "sha256": "6d7b0a3d810338980fac62cc8c2af2c6ff7ebf0137aad78fa29fd52672acccb6",
+      "bytes": 3402
+    },
+    {
+      "path": "kdboost/waveform_kernel.py",
+      "sha256": "4ca31f3dd9d6b5e16d14c332bf728792dd7279a7abec516576887f75b6d1b12a",
+      "bytes": 6217
+    },
+    {
+      "path": "paper/README.md",
+      "sha256": "29b28d0063ffb4091ab5b05d59304f5be07d2119946852ac8ba2e2783c7b677b",
+      "bytes": 4540
+    },
+    {
+      "path": "paper/__init__.py",
+      "sha256": "160a50968b429466c0a6570f33d7514dfe2a4d9b793e5ddab5126aed9bb6e369",
+      "bytes": 70
+    },
+    {
+      "path": "paper/plots/__init__.py",
+      "sha256": "160a50968b429466c0a6570f33d7514dfe2a4d9b793e5ddab5126aed9bb6e369",
+      "bytes": 70
+    },
+    {
+      "path": "paper/plots/compose.py",
+      "sha256": "687b14a952e7b752bb40523f73d095be42de738094da2e9d7e418db9d1460c20",
+      "bytes": 3893
+    },
+    {
+      "path": "paper/plots/gdp.py",
+      "sha256": "32923498f8d0c9b5f009dbff2c3d9e7a540679f04e3341331cefa774b23ec735",
+      "bytes": 10764
+    },
+    {
+      "path": "paper/plots/geometry.py",
+      "sha256": "923a8b921e4ce7488a273647a1beff8e44922b0e24327ee789ff8750f315e35e",
+      "bytes": 1061
+    },
+    {
+      "path": "paper/plots/gw.py",
+      "sha256": "9404c05f1fc3b55555fc67d00c52f3c971b1a0d1bdf41fbe7869f65042be5724",
+      "bytes": 11290
+    },
+    {
+      "path": "paper/plots/gw_neural.py",
+      "sha256": "54984457d25752188ee94d5eaca7e516a10499b19775e4b722861a1c39f740b6",
+      "bytes": 13163
+    },
+    {
+      "path": "paper/plots/macrocycle.py",
+      "sha256": "de6323094d8c92c5b449c62ca20a1841165908d2c8fbcffafb9b47ec26d41457",
+      "bytes": 16588
+    },
+    {
+      "path": "paper/plots/synthetic.py",
+      "sha256": "b0f540f7c0d4c5e21d82915ee23851908852e1d04eeab43eadf4c41356f84925",
+      "bytes": 6294
+    },
+    {
+      "path": "paper/results/gdp/region_catalog.csv",
+      "sha256": "38dd9004fd01c2a0cd5ca197f1798173c5eae425c72e6162afe92d83459d02f6",
+      "bytes": 1214
+    },
+    {
+      "path": "paper/results/gdp/region_metrics.csv",
+      "sha256": "c5a32e1094b6e1a802abe68ccaddf67172ae95844516c8c3feff5807a2748a2c",
+      "bytes": 9147
+    },
+    {
+      "path": "paper/results/gdp/split_metrics.csv",
+      "sha256": "374d848f527538e47d5400344b17e4ee3e78ff8c8684e34429262352b33e04a4",
+      "bytes": 13343
+    },
+    {
+      "path": "paper/results/gw/attribution.json",
+      "sha256": "87977e39e43a658515a6b4aa954a0aafa7478aca20ce779e94a2372008f8af8c",
+      "bytes": 292
+    },
+    {
+      "path": "paper/results/gw/plot_curves.json",
+      "sha256": "376010ef64f3614ec99aa12ee2d93b316370c92c37e6057cd63e25c07de722cc",
+      "bytes": 54937
+    },
+    {
+      "path": "paper/results/gw/reference_contributions.csv",
+      "sha256": "82ee89c489e8afdb1e7cc807d4b6f449756ca032b0566f5a7993f85d372d0180",
+      "bytes": 7201
+    },
+    {
+      "path": "paper/results/gw/split_metrics.csv",
+      "sha256": "857c92edca6b9196ff115035a721cfc5b84c42fadab54272af4598cbbf8a5109",
+      "bytes": 996
+    },
+    {
+      "path": "paper/results/gw/waveform_sensitivity.json",
+      "sha256": "c1542ecc2b2cedeb9e742041fee1b2983e3a909151dc4529a621fb9566073c00",
+      "bytes": 2738
+    },
+    {
+      "path": "paper/results/macrocycle/figure_metadata.json",
+      "sha256": "0fc84fd3333c335631ada9c60390762223fbe996f263b8d507cd2131cddafa6b",
+      "bytes": 429
+    },
+    {
+      "path": "paper/results/macrocycle/map_coordinates.csv",
+      "sha256": "6f4ad5c77a1f9ddf862a52a7ff43b4b1ab98a91d3374e04666f44b4c7dc33895",
+      "bytes": 7653
+    },
+    {
+      "path": "paper/results/macrocycle/reference_molecules.csv",
+      "sha256": "12556525083c368f91560f0efb0979769a8ed83243950aee355ee61eb61f571e",
+      "bytes": 219
+    },
+    {
+      "path": "paper/results/macrocycle/representation_corrections.csv",
+      "sha256": "3511649493456d1069ae0689ee18536c287259370a4e331499294df6c7c9007f",
+      "bytes": 207
+    },
+    {
+      "path": "paper/results/macrocycle/representation_weights.csv",
+      "sha256": "250f298da65afd2994fca9d9cd7e74e49f97ac3c45ed4c8d6a58c130a5a89b5a",
+      "bytes": 649
+    },
+    {
+      "path": "paper/results/macrocycle/split_metrics.csv",
+      "sha256": "19d332c6ed4240c51719f9fcb0ec769fd47c9ee9f4a7031523812cea97f1b16e",
+      "bytes": 1991
+    },
+    {
+      "path": "paper/results/manifest.json",
+      "sha256": "5329d67a3d7211737bee6bb2adb4257a7e69147f353007a5ffc1422cfe11657b",
+      "bytes": 11449
+    },
+    {
+      "path": "paper/results/neural/attribution.json",
+      "sha256": "2d67eadd68dbce5d3658bfd31db331fc45a30317d05f607928a71105f9f90be4",
+      "bytes": 17321
+    },
+    {
+      "path": "paper/results/neural/split_metrics.csv",
+      "sha256": "c41f5cf66f357cbfe674de50236a61c1c8dc2245f7b5f1902276d129d7c60cfc",
+      "bytes": 3900
+    },
+    {
+      "path": "paper/results/synthetic/showcase_path_predictions.csv",
+      "sha256": "1e050202fd194c154d233d687466e32554e6ffa23a8168ce739c342b26fd4a5f",
+      "bytes": 59030
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "8d145d625fb1c8a966c9e6f83c244f05cf61aadee3e5623fdaf9ba331c37ff68",
+      "bytes": 1669
+    },
+    {
+      "path": "tests/test_binary_classification.py",
+      "sha256": "d7ce9f58d8ab63d2bc09537faa6c763ec600547c7d23f102892880e8b5274957",
+      "bytes": 4092
+    },
+    {
+      "path": "tests/test_calibration_diagnostics.py",
+      "sha256": "3467b394decd4e8dc0929882cf03790765457041910d17a78c46cd34edbc4172",
+      "bytes": 4640
+    },
+    {
+      "path": "tests/test_correlated_fisher_spatial.py",
+      "sha256": "5ba7c82ccb03526a9875bf16cce11e3dc95499f96efa18a36b84cc5d41a7f4cb",
+      "bytes": 25549
+    },
+    {
+      "path": "tests/test_engine_upgrades.py",
+      "sha256": "05fd3265661afc82e9208158b3a1cdf4f89b97036f197f6d6d0c6d4ba8dfc53b",
+      "bytes": 5848
+    },
+    {
+      "path": "tests/test_estimators.py",
+      "sha256": "da0b8c123b024368b0dbe8b5b18f437769cd499573db60d82e4e147c164f6734",
+      "bytes": 4106
+    },
+    {
+      "path": "tests/test_frozen_output_correlation.py",
+      "sha256": "c8fdc0c1e90256fc4d872d35d586fd2e1c105bd77dc49e98d00fc9d1d9eabe6e",
+      "bytes": 3548
+    },
+    {
+      "path": "tests/test_general_multioutput_gaussian.py",
+      "sha256": "8224da086d19a5694397ba5594ddc250ba0913327cdf0c8c934270d575b59c2b",
+      "bytes": 12373
+    },
+    {
+      "path": "tests/test_kernel_diagnostics.py",
+      "sha256": "901c7bd88ab41ee3a3299bd22fc5c6f070fa3626463a1e498762850ef135852b",
+      "bytes": 3256
+    },
+    {
+      "path": "tests/test_kernels.py",
+      "sha256": "cf072a9024d39595eee916c2bea09633f8d7d405dc0bf5dd8255e6ddd6dd6544",
+      "bytes": 9564
+    },
+    {
+      "path": "tests/test_latent_inference.py",
+      "sha256": "f5238fcdbc97b831e38e13e01720e016c3cf80ecf3a965af4fa8748ded796f81",
+      "bytes": 5082
+    },
+    {
+      "path": "tests/test_low_rank_gaussian.py",
+      "sha256": "ee8f406ae4ebd60390aec499f6b37b258856e8a1a3268e487d37fa09047b7b09",
+      "bytes": 7568
+    },
+    {
+      "path": "tests/test_multiclass_alternatives.py",
+      "sha256": "bbb37a22535f4876309d4cf30259a7b44017d5b9f8a28333bbafab68d565681f",
+      "bytes": 4851
+    },
+    {
+      "path": "tests/test_multiclass_classification.py",
+      "sha256": "b8bc68ee5c6dbfafc8413955c97a815163af2b9f8e0ca07bd7bac1825ad048df",
+      "bytes": 1632
+    },
+    {
+      "path": "tests/test_multivariate_gaussian.py",
+      "sha256": "b452fea269fd8ce48c4d573ae3266c77c3a72d0f10dbdba52a15d8cac7a5a51a",
+      "bytes": 12402
+    },
+    {
+      "path": "tests/test_multivariate_regularization.py",
+      "sha256": "715ca1111f17fcc017767fbb4beff1bc75b290a6b2dec3e03ba845bdb0ebefa4",
+      "bytes": 5925
+    },
+    {
+      "path": "tests/test_probabilistic_leaves.py",
+      "sha256": "29aece16df7f9e6dee8c2ab29064f67068e77d4b7149909519816fe6f57f0b76",
+      "bytes": 5740
+    },
+    {
+      "path": "tests/test_regularized_multioutput.py",
+      "sha256": "f8ee607b8f4166bf650bc1d06bf83b44bae2257ceb4bd0830211840564ea9bcb",
+      "bytes": 3662
+    },
+    {
+      "path": "tests/test_representation_testing.py",
+      "sha256": "35a5466722c7a474cfd745dfd540d187535a70ea1ec74c650ac50bcd30db5215",
+      "bytes": 1904
+    },
+    {
+      "path": "tests/test_residual_output_covariance.py",
+      "sha256": "c3963872469737db78e1f95dfcc87c16061442cf5fb8764881b5fe372a703905",
+      "bytes": 3303
+    },
+    {
+      "path": "tests/test_response_families.py",
+      "sha256": "e64887d6734afdb844c2e68ce18ec8b32c05da3d7c923bd3f6c3644ef36c119a",
+      "bytes": 3101
+    },
+    {
+      "path": "tests/test_shared_multivariate_mean.py",
+      "sha256": "b041c228845e616a535d1face313612a198fc12fa14b19ac49d3527e5e6c3dbd",
+      "bytes": 2676
+    },
+    {
+      "path": "tests/test_shrunk_correlation_gaussian.py",
+      "sha256": "a6bb409bc2b6a8f62abdafa73a020a80be45ac8ee2808b1b177026fa79e0720f",
+      "bytes": 3655
+    },
+    {
+      "path": "tests/test_spike_structure_kernels.py",
+      "sha256": "5c9822fa263fb82d6e773ef1c5912dac2bedde75500ce2072316f37044945454",
+      "bytes": 1711
+    },
+    {
+      "path": "tests/test_student_t_kernel_fitting.py",
+      "sha256": "0e3259d896342d2053dee8aa873264f680587c136a85d663348b6ac846eda4a0",
+      "bytes": 4684
+    },
+    {
+      "path": "tests/test_student_t_mean_boosting.py",
+      "sha256": "6806585441ba8d185112ca99a7c3b1c9a4f7551242ecdfa267258171b3e3cf93",
+      "bytes": 3323
+    },
+    {
+      "path": "tests/test_student_t_scale_boosting.py",
+      "sha256": "a6327aec0b32685ca1fa8c5f3fba19f3119ff5bd5ad2d5a87c433ab99039bf72",
+      "bytes": 3303
+    },
+    {
+      "path": "tests/test_trajectory_waveform_kernels.py",
+      "sha256": "6bff31d6e766a4ed572f1b892514f08a4431b7aa8b6b1a3928b4a821e0e130fd",
+      "bytes": 1434
+    },
+    {
+      "path": "tools/audit_release.py",
+      "sha256": "d0ca2b9fa80f975d0035c5122b2d902ecc3565e866df4d329dbd8854447df939",
+      "bytes": 3415
+    },
+    {
+      "path": "tools/make_release.py",
+      "sha256": "b994b3e896442f3f83c0216e78f42ccf26b3cb11a73c78d71aae05ce4b18221e",
+      "bytes": 802
+    }
+  ],
+  "file_count": 121
+}
