@@ -4,11 +4,21 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kdboost"
-version = "0.1.0.dev0"
-description = "Kernel-Distributional Boosting: probabilistic boosting with domain kernels for calibrated and interpretable scientific predictions"
+version = "0.1.0"
+description = "KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 authors = [
     { name = "Jonas Verhellen", email = "jonas.verhellen@sund.ku.dk" },
     { name = "Timothy De Deyn" },
@@ -29,6 +39,7 @@ dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<2"]
 Homepage = "https://github.com/DSDD-UCPH/KDBoost"
 Repository = "https://github.com/DSDD-UCPH/KDBoost"
 Issues = "https://github.com/DSDD-UCPH/KDBoost/issues"
+Paper = "https://arxiv.org/abs/2612.12893"
 
 [project.optional-dependencies]
 paper = ["matplotlib>=3.8,<4", "pandas>=2.2,<3", "geopandas>=0.14,<2", "pypdf>=4,<7", "reportlab>=4,<5", "threadpoolctl>=3"]

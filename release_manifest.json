@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "c78dd4c1f5e4e40e70a6cee6f3198b7acc7cfb0aaa5becfe9e6bc64c54713ea2",
-      "bytes": 9333
+      "sha256": "ab138c915e81cbcb8979187eead4595c544fc2832503b19120490785c0d30bb2",
+      "bytes": 9725
     },
     {
       "path": "THIRD_PARTY.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "kdboost/__init__.py",
-      "sha256": "3716e106553d4cbc4ea31f8c4d8ad128d97ee40de6e8d30a81390283ac478f07",
-      "bytes": 5292
+      "sha256": "42ca297fd5bf7cd2a080dbe60e1eceb74c931fabf247be96223128e926d29613",
+      "bytes": 5287
     },
     {
       "path": "kdboost/binary_classification.py",
@@ -413,8 +413,8 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "8d145d625fb1c8a966c9e6f83c244f05cf61aadee3e5623fdaf9ba331c37ff68",
-      "bytes": 1669
+      "sha256": "2d1d7f094d146f80d524ddad5943aeb40c5f3b07552b71aa34320af5808d2465",
+      "bytes": 2074
     },
     {
       "path": "tests/test_binary_classification.py",

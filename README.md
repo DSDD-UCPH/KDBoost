@@ -1,5 +1,6 @@
 # KDBoost: Probabilistic Boosting with Domain Kernels
 
+[![PyPI](https://img.shields.io/pypi/v/kdboost.svg)](https://pypi.org/project/kdboost/)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.12893-b31b1b.svg)](https://arxiv.org/abs/2612.12893)
 [![Tests](https://github.com/DSDD-UCPH/KDBoost/actions/workflows/tests.yml/badge.svg)](https://github.com/DSDD-UCPH/KDBoost/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
@@ -8,7 +9,7 @@
 **Kernel-Distributional Boosting (KDBoost)** jointly learns covariate-dependent predictive distributions (via distributional tree boosting) and domain-kernel Gaussian processes under a shared likelihood, coupling boosted-tree updates across observations through the correlated Fisher information.
 
 <p align="center">
-  <img src="docs/figures/fig1_overview.png" alt="Overview of KDBoost" width="100%">
+  <img src="https://raw.githubusercontent.com/DSDD-UCPH/KDBoost/main/docs/figures/fig1_overview.png" alt="Overview of KDBoost" width="100%">
 </p>
 
 ## Why KDBoost?
@@ -21,7 +22,7 @@ In many scientific domains, observations carry both **measured covariates** $`\m
 - **Flexible response models:** Scalar Gaussian regression, multi-representation additive kernels, multivariate Gaussian regression, and binary or native-softmax Fisher–Laplace classification.
 
 <p align="center">
-  <img src="docs/figures/fig2_synthetic.png" alt="Synthetic ablation isolating tree and kernel contributions" width="100%">
+  <img src="https://raw.githubusercontent.com/DSDD-UCPH/KDBoost/main/docs/figures/fig2_synthetic.png" alt="Synthetic ablation isolating tree and kernel contributions" width="100%">
 </p>
 
 ---
@@ -31,8 +32,8 @@ In many scientific domains, observations carry both **measured covariates** $`\m
 Python 3.10 or newer:
 
 ```bash
-python -m pip install .
-# With optional plotting and test dependencies:
+pip install kdboost
+# Or install from source with optional plotting and test dependencies:
 python -m pip install '.[paper,test]'
 ```
 
@@ -166,17 +167,17 @@ contrib = reference_contributions(model, X_test; structured = S_test)
 
 ### Spatial distribution shift (European NUTS-2 GDP)
 <p align="center">
-  <img src="docs/figures/fig3_gdp.png" alt="European GDP under spatial distribution shifts" width="100%">
+  <img src="https://raw.githubusercontent.com/DSDD-UCPH/KDBoost/main/docs/figures/fig3_gdp.png" alt="European GDP under spatial distribution shifts" width="100%">
 </p>
 
 ### Multi-representation molecular prediction (Macrocycle permeability)
 <p align="center">
-  <img src="docs/figures/fig4_macrocycles.png" alt="Macrocycle permeability multi-representation prediction and attribution" width="100%">
+  <img src="https://raw.githubusercontent.com/DSDD-UCPH/KDBoost/main/docs/figures/fig4_macrocycles.png" alt="Macrocycle permeability multi-representation prediction and attribution" width="100%">
 </p>
 
 ### Multivariate regression & classification (Gravitational waves and retinal spike trains)
 <p align="center">
-  <img src="docs/figures/fig5_gw_neural.png" alt="Gravitational waves and neural spike-train classification" width="100%">
+  <img src="https://raw.githubusercontent.com/DSDD-UCPH/KDBoost/main/docs/figures/fig5_gw_neural.png" alt="Gravitational waves and neural spike-train classification" width="100%">
 </p>
 
 ---

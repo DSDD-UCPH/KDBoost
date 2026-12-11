@@ -171,4 +171,4 @@ __all__ = [
     "TanimotoKernel",
     "spectral_kernel_diagnostics",
 ]
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"
