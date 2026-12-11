@@ -8,8 +8,8 @@
     },
     {
       "path": ".github/workflows/publish.yml",
-      "sha256": "84c4817fccec6ec142874da2941be479749557caab81fd7dc8069b696736cf0a",
-      "bytes": 833
+      "sha256": "dad0200719226002542b063070b8fb18e1b6d65f2bce2591e936fe0303f2f216",
+      "bytes": 877
     },
     {
       "path": ".github/workflows/tests.yml",
